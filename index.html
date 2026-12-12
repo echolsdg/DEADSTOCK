@@ -1,0 +1,783 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>deadstock-exe</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Handjet:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- HEADER -->
+    <div id="header">
+
+        <div class="top_bar">
+            <p>DEADSTOCK SYSTEM // 001</p>
+            <p>[ ONLINE ]</p>
+        </div>
+
+        <div class="logo_area">
+            <h1>DEADSTOCK.exe</h1>
+            <p>UNDERGROUND_FASHION_ARCHIVE</p>
+        </div>
+
+        <div id="navigation">
+            <a href="#home">HOME</a>
+            <a href="#archive">ARCHIVE</a>
+            <a href="#add_item">ADD ITEM</a>
+            <a href="#stats">STATS</a>
+            <a href="#about">ABOUT</a>
+        </div>
+
+    </div>
+
+
+
+
+    <!-- LOGIN -->
+<div id="login_section">
+
+    <h2>*LOGIN_</h2>
+    <p>[ AUTHENTICATION REQUIRED ]</p>
+
+    <form id="login_form">
+
+        <label for="email">EMAIL</label>
+        <input type="email" id="email" required>
+
+        <label for="password">PASSWORD</label>
+        <input type="password" id="password" required>
+
+        <button type="submit" class="main_button">
+            ACCESS ARCHIVE
+        </button>
+
+    </form>
+
+    <p id="login_message"></p>
+
+    <button type="button" id="logout_button" hidden>
+        LOG OUT
+    </button>
+
+</div>
+
+
+    <!-- HOME -->
+    <div id="home">
+
+        <div class="home_heading">
+            <p>[ ARCHIVE ACCESS GRANTED ]</p>
+            <h2>YOUR CLOSET. YOUR ARCHIVE.</h2>
+        </div>
+
+        <div class="home_layout">
+
+            <!-- MAIN VISUAL -->
+            <div class="featured_area">
+
+                <div class="featured_image">
+                    <img src="images/featured.jpg" alt="Underground fashion editorial">
+                </div>
+
+                <div class="featured_text">
+                    <p>DEADSTOCK_001</p>
+                    <h3>THE UNDERGROUND ARCHIVE</h3>
+                    <p>
+                        Designer clothing, streetwear, and artist merch.
+                        All in one place.
+                    </p>
+
+                    <a href="#archive" class="main_button">
+                        ENTER ARCHIVE
+                    </a>
+                </div>
+
+            </div>
+
+
+            <!-- SIDE CONTENT -->
+            <div class="side_content">
+
+                <div class="side_image">
+                    <img src="images/side1.jpg" alt="Designer fashion photography">
+                    <p>VISUAL_001.JPG</p>
+                </div>
+
+                <div class="video_window">
+
+                    <div class="video_header">
+                        <p>visual_feed.exe</p>
+                        <p>_ □ X</p>
+                    </div>
+
+                    <video autoplay muted loop playsinline>
+                        <source src="videos/visual_loop.mp4" type="video/mp4">
+                    </video>
+
+                    <p class="video_caption">[ LOOPING VISUAL FEED ]</p>
+
+                </div>
+
+                <div class="side_image">
+                    <img src="images/side2.jpg" alt="Underground clothing editorial">
+                    <p>VISUAL_002.JPG</p>
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- DECORATIVE BANNER -->
+        <div class="home_banner">
+            <p>DESIGNER / STREETWEAR / ARTIST MERCH</p>
+            <p>DEADSTOCK.exe © 2000</p>
+        </div>
+
+    </div>
+
+
+    <!-- ARCHIVE -->
+    <div id="archive">
+
+        <div class="section_heading">
+            <h2>THE ARCHIVE_</h2>
+            <p>[ BROWSE / SEARCH / MANAGE ]</p>
+        </div>
+
+        <div class="search_area">
+
+            <input type="text" id="search" placeholder="Search clothing...">
+
+            <button type="button" id="search_button">SEARCH</button>
+
+            <select id="brand_filter">
+                <option value="all">All Brands</option>
+            </select>
+
+            <select id="category_filter">
+                <option value="all">All Categories</option>
+                <option value="Tops">Tops</option>
+                <option value="Bottoms">Bottoms</option>
+                <option value="Outerwear">Outerwear</option>
+                <option value="Footwear">Footwear</option>
+                <option value="Accessories">Accessories</option>
+            </select>
+
+            <select id="type_filter">
+                <option value="all">All Types</option>
+                <option value="Designer">Designer</option>
+                <option value="Artist Merch">Artist Merch</option>
+            </select>
+
+        </div>
+
+
+        <!-- CLOTHING GRID -->
+        <div id="clothing_container">
+
+
+        </div>
+
+    </div>
+
+
+    <!-- ADD ITEM -->
+    <div id="add_item">
+
+        <div class="window_header">
+            <p>add_item.exe</p>
+            <p>_ □ X</p>
+        </div>
+
+        <div class="form_content">
+
+            <h2>ADD TO ARCHIVE_</h2>
+            <p class="small_text">[ CREATE NEW CLOTHING RECORD ]</p>
+
+            <form id="item_form">
+
+                <div class="form_group">
+                    <label for="item_name">ITEM NAME</label>
+                    <input type="text" id="item_name" placeholder="Enter item name" required>
+                </div>
+
+                <div class="form_group">
+                    <label for="brand">BRAND / ARTIST</label>
+                    <input type="text" id="brand" placeholder="Enter brand or artist" required>
+                </div>
+
+                <div class="form_group">
+                    <label for="item_type">COLLECTION TYPE</label>
+                    <select id="item_type" required>
+                        <option value="">Select Type</option>
+                        <option value="Designer">Designer</option>
+                        <option value="Artist Merch">Artist Merch</option>
+                    </select>
+                </div>
+
+                <div class="form_group">
+                    <label for="category">CATEGORY</label>
+                    <select id="category" required>
+                        <option value="">Select Category</option>
+                        <option value="Tops">Tops</option>
+                        <option value="Bottoms">Bottoms</option>
+                        <option value="Outerwear">Outerwear</option>
+                        <option value="Footwear">Footwear</option>
+                        <option value="Accessories">Accessories</option>
+                    </select>
+                </div>
+
+                <div class="form_group">
+                    <label for="size">SIZE</label>
+                    <input type="text" id="size" placeholder="Enter size">
+                </div>
+
+                <div class="form_group">
+                    <label for="price">PRICE</label>
+                    <input type="number" id="price" min="0" step="0.01" placeholder="0.00" required>
+                </div>
+
+                <div class="form_group">
+                    <label for="condition">CONDITION</label>
+                    <select id="condition" required>
+                        <option value="">Select Condition</option>
+                        <option value="New">New</option>
+                        <option value="Like New">Like New</option>
+                        <option value="Used">Used</option>
+                        <option value="Worn">Worn</option>
+                    </select>
+                </div>
+
+                <div class="form_group">
+                    <label for="status">STATUS</label>
+                    <select id="status" required>
+                        <option value="Owned">Owned</option>
+                        <option value="Wishlist">Wishlist</option>
+                    </select>
+                </div>
+
+                <div class="form_group">
+                    <label for="image_url">IMAGE URL</label>
+                    <input type="url" id="image_url" placeholder="https://example.com/image.jpg">
+                </div>
+
+                <div class="form_buttons">
+                    <button type="submit" class="main_button">SAVE TO ARCHIVE</button>
+                    <button type="reset">CLEAR</button>
+                </div>
+
+
+                
+
+            </form>
+
+
+            <p id="message"></p>
+
+        </div>
+
+    </div>
+
+
+    <!-- STATS -->
+    <div id="stats">
+
+        <div class="section_heading">
+            <h2>COLLECTION STATS</h2>
+            <p>[ ARCHIVE INFORMATION ]</p>
+        </div>
+
+        <div id="stats_container">
+
+            <div class="stat_box">
+                <h3>TOTAL ITEMS</h3>
+                <p id="total_items">0</p>
+            </div>
+
+            <div class="stat_box">
+                <h3>COLLECTION VALUE</h3>
+                <p id="total_value">$0.00</p>
+            </div>
+
+            <div class="stat_box">
+                <h3>AVERAGE PRICE</h3>
+                <p id="average_price">$0.00</p>
+            </div>
+
+            <div class="stat_box">
+                <h3>WISHLIST ITEMS</h3>
+                <p id="wishlist_count">0</p>
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- ABOUT -->
+    <div id="about">
+
+        <h2>ABOUT DEADSTOCK.exe_</h2>
+
+        <p>
+            DEADSTOCK.exe is a digital clothing archive for
+            designer fashion, streetwear, and underground artist
+            merchandise. Built for collectors who want to organize
+            their pieces and keep track of their collection.
+        </p>
+
+    </div>
+
+
+    <!-- FOOTER -->
+    <div id="footer">
+        <p>DEADSTOCK.exe // UNDERGROUND FASHION ARCHIVE</p>
+        <p id="database_status">[ DATABASE ONLINE ]</p>
+    </div>
+
+
+
+<!-- Firebase Libraries -->
+<script src="https://www.gstatic.com/firebasejs/10.12.5/firebase-app-compat.js"></script>
+
+<script src="https://www.gstatic.com/firebasejs/10.12.5/firebase-firestore-compat.js"></script>
+
+<script src="https://www.gstatic.com/firebasejs/10.12.5/firebase-auth-compat.js"></script>
+
+<script>
+
+    // Firebase config
+    const firebaseConfig = {
+        apiKey: "AIzaSyDbFRfT81-upyRWXprCZdmsBGl81wIkvK4",
+        authDomain: "deadstock-exe.firebaseapp.com",
+        projectId: "deadstock-exe",
+        storageBucket: "deadstock-exe.firebasestorage.app",
+        messagingSenderId: "815215247153",
+        appId: "1:815215247153:web:ab92b09d97749a5c54ba10"
+    };
+
+    // Connecting to Firebase
+    firebase.initializeApp(firebaseConfig);
+
+    // Connecting to Firestore
+    const db = firebase.firestore();
+
+    // Connecting to Authentication
+    const auth = firebase.auth();
+
+    let editingId = null;
+
+    console.log("Firebase initialized successfully");
+
+    // Login functionality
+    document.getElementById("login_form").addEventListener("submit", async function(event) {
+
+        event.preventDefault();
+
+        const email = document.getElementById("email").value;
+        const password = document.getElementById("password").value;
+        const message = document.getElementById("login_message");
+
+        try {
+            await auth.signInWithEmailAndPassword(email, password);
+
+        } catch (error) {
+            message.textContent = "Login failed. Check your email and password.";
+        }
+
+    });
+
+    // Check authentication status
+    auth.onAuthStateChanged(function(user) {
+
+        if (user) {
+            document.getElementById("login_form").hidden = true;
+            document.getElementById("logout_button").hidden = false;
+            document.getElementById("login_message").textContent =
+                "Logged in as: " + user.email;
+        } else {
+            document.getElementById("login_form").hidden = false;
+            document.getElementById("logout_button").hidden = true;
+            document.getElementById("login_message").textContent =
+                "Please log in to access your archive.";
+        }
+
+        displayItems();
+
+    });
+
+    // Logout functionality
+    document.getElementById("logout_button").addEventListener("click", async function() {
+
+        await auth.signOut();
+
+        document.getElementById("email").value = "";
+        document.getElementById("password").value = "";
+
+        editingId = null;
+
+        document.getElementById("item_name").value = "";
+        document.getElementById("brand").value = "";
+        document.getElementById("item_type").value = "";
+        document.getElementById("category").value = "";
+        document.getElementById("size").value = "";
+        document.getElementById("price").value = "";
+        document.getElementById("condition").value = "";
+        document.getElementById("status").value = "Owned";
+        document.getElementById("image_url").value = "";
+        document.getElementById("message").textContent = "";
+
+        document.getElementById("search").value = "";
+        const brandDropdown = document.getElementById("brand_filter");
+
+        brandDropdown.innerHTML = "";
+
+        const option = document.createElement("option");
+        option.value = "all";
+        option.textContent = "All Brands";
+
+        brandDropdown.appendChild(option);
+        document.getElementById("category_filter").value = "all";
+        document.getElementById("type_filter").value = "all";
+
+    });
+
+
+    // Add clothing to Firestore
+    document.getElementById("item_form").addEventListener("submit", async function(event) {
+
+        event.preventDefault();
+
+        const user = auth.currentUser;
+        const message = document.getElementById("message");
+
+        if (!user) {
+            message.textContent = "Please log in first.";
+            return;
+        }
+
+        const item = {
+            name: document.getElementById("item_name").value,
+            brand: document.getElementById("brand").value,
+            type: document.getElementById("item_type").value,
+            category: document.getElementById("category").value,
+            size: document.getElementById("size").value,
+            price: Number(document.getElementById("price").value),
+            condition: document.getElementById("condition").value,
+            status: document.getElementById("status").value,
+            image: document.getElementById("image_url").value
+        };
+
+        try {
+
+            if (editingId == null) {
+
+                await db.collection("users").doc(user.uid)
+                    .collection("clothing").add(item);
+
+                message.textContent = "Item saved successfully!";
+
+            } else {
+
+                await db.collection("users").doc(user.uid)
+                    .collection("clothing").doc(editingId).update(item);
+
+                message.textContent = "Item updated successfully!";
+
+            }
+
+            editingId = null;
+
+            document.getElementById("item_name").value = "";
+            document.getElementById("brand").value = "";
+            document.getElementById("item_type").value = "";
+            document.getElementById("category").value = "";
+            document.getElementById("size").value = "";
+            document.getElementById("price").value = "";
+            document.getElementById("condition").value = "";
+            document.getElementById("status").value = "Owned";
+            document.getElementById("image_url").value = "";
+
+            displayItems();
+
+        } catch (error) {
+            message.textContent = "Error saving item.";
+            console.log(error);
+        }
+
+    });
+
+
+    // Display clothing from Firestore
+    async function displayItems() {
+
+        const user = auth.currentUser;
+        const container = document.getElementById("clothing_container");
+
+        container.innerHTML = "";
+
+        if (!user) {
+            document.getElementById("total_items").textContent = "0";
+            document.getElementById("total_value").textContent = "$0.00";
+            document.getElementById("average_price").textContent = "$0.00";
+            document.getElementById("wishlist_count").textContent = "0";
+            return;
+        }
+
+        try {
+
+            const snapshot = await db.collection("users").doc(user.uid)
+                .collection("clothing").get();
+
+            // Update brand dropdown
+            const brandDropdown = document.getElementById("brand_filter");
+            const selectedBrand = brandDropdown.value;
+
+            brandDropdown.innerHTML = '<option value="all">All Brands</option>';
+
+            let brands = [];
+
+            snapshot.forEach(function(doc) {
+                const item = doc.data();
+
+                if (brands.includes(item.brand.toUpperCase()) == false) {
+
+                    brands.push(item.brand.toUpperCase());
+
+                    const option = document.createElement("option");
+                    option.value = item.brand;
+                    option.textContent = item.brand;
+ 
+                    brandDropdown.appendChild(option);
+                }
+            });
+
+            brandDropdown.value = selectedBrand;
+
+            if (brandDropdown.value == "") {
+            brandDropdown.value = "all";
+           }
+
+            let totalItems = 0;
+            let totalValue = 0;
+            let wishlistCount = 0;
+            let averagePrice = 0;
+
+            snapshot.forEach(function(doc) {
+
+                const item = doc.data();
+
+                // Calculate collection statistics
+                totalItems = totalItems + 1;
+                totalValue = totalValue + item.price;
+
+                if (item.status == "Wishlist") {
+                wishlistCount = wishlistCount + 1;
+                }
+               
+                // Search clothing
+                const search = document.getElementById("search").value.toUpperCase();
+
+                if (search != "") {
+                    if (item.name.toUpperCase().includes(search) == false &&
+                        item.brand.toUpperCase().includes(search) == false) {
+                        return;
+                    }
+                }
+                // Get selected filters
+                const brandFilter = document.getElementById("brand_filter").value;
+                const categoryFilter = document.getElementById("category_filter").value;
+                const typeFilter = document.getElementById("type_filter").value;
+
+                // Filter by brand
+                if (brandFilter != "all" &&
+                    item.brand.toUpperCase() != brandFilter.toUpperCase()) {
+                    return;
+                }
+
+               // Filter by category
+               if (categoryFilter != "all" && item.category != categoryFilter) {
+                   return;
+               }
+
+              // Filter by collection type
+              if (typeFilter != "all" && item.type != typeFilter) {
+                  return;
+              }
+
+                const card = document.createElement("div");
+                card.className = "clothing_card";
+
+                const image = document.createElement("img");
+
+                if (item.image == "") {
+                    image.src = "images/featured.jpg";
+                } else {
+                    image.src = item.image;
+                }
+
+                image.alt = item.name;
+
+                const info = document.createElement("div");
+                info.className = "card_info";
+
+                const brand = document.createElement("p");
+                brand.className = "brand";
+                brand.textContent = item.brand;
+
+                const name = document.createElement("h3");
+                name.textContent = item.name;
+
+                const size = document.createElement("p");
+                size.textContent = "SIZE: " + item.size;
+
+                const condition = document.createElement("p");
+                condition.textContent = "CONDITION: " + item.condition;
+
+                const status = document.createElement("p");
+                status.textContent = "STATUS: " + item.status;
+
+                const category = document.createElement("p");
+                category.textContent = "CATEGORY: " + item.category;
+
+                const type = document.createElement("p");
+                type.textContent = "TYPE: " + item.type;
+
+                const price = document.createElement("p");
+                price.className = "price";
+                price.textContent = "$" + item.price.toFixed(2);
+
+                info.appendChild(brand);
+                info.appendChild(name);
+                info.appendChild(size);
+                info.appendChild(condition);
+                info.appendChild(status);
+                info.appendChild(category);
+                info.appendChild(type);
+                info.appendChild(price);
+
+                // Create buttons
+                const buttons = document.createElement("div");
+                buttons.className = "card_buttons";
+
+                const deleteButton = document.createElement("button");
+                deleteButton.textContent = "DELETE";
+
+                deleteButton.addEventListener("click", function() {
+                    deleteItem(doc.id);
+                });
+
+                const editButton = document.createElement("button");
+                editButton.textContent = "EDIT";
+
+                editButton.addEventListener("click", function() {
+                    editItem(doc.id, item);
+                });
+
+                buttons.appendChild(editButton);
+                buttons.appendChild(deleteButton);
+
+                info.appendChild(buttons);
+
+                card.appendChild(image);
+                card.appendChild(info);
+
+                container.appendChild(card);
+                
+
+            });
+
+            // Calculate average price
+            if (totalItems > 0) {
+                averagePrice = totalValue / totalItems;
+            }
+
+            // Display statistics
+            document.getElementById("total_items").textContent = totalItems;
+            document.getElementById("total_value").textContent = "$" + totalValue.toFixed(2);
+            document.getElementById("average_price").textContent = "$" + averagePrice.toFixed(2);
+            document.getElementById("wishlist_count").textContent = wishlistCount;
+
+        } catch (error) {
+            console.log(error);
+        }
+
+    }
+
+
+    // Delete clothing from Firestore
+    async function deleteItem(id) {
+
+        const user = auth.currentUser;
+
+        if (!user) {
+            return;
+        }
+
+        try {
+
+            await db.collection("users").doc(user.uid)
+                .collection("clothing").doc(id).delete();
+
+            displayItems();
+
+        } catch (error) {
+            console.log(error);
+            document.getElementById("message").textContent = "Error deleting item.";
+        }
+
+    }
+
+
+    // Edit clothing
+    function editItem(id, item) {
+
+        editingId = id;
+
+        document.getElementById("item_name").value = item.name;
+        document.getElementById("brand").value = item.brand;
+        document.getElementById("item_type").value = item.type;
+        document.getElementById("category").value = item.category;
+        document.getElementById("size").value = item.size;
+        document.getElementById("price").value = item.price;
+        document.getElementById("condition").value = item.condition;
+        document.getElementById("status").value = item.status;
+        document.getElementById("image_url").value = item.image;
+
+        document.getElementById("message").textContent = "Editing item.";
+
+    }
+
+
+    document.getElementById("item_form").addEventListener("reset", function() {
+        editingId = null;
+    });
+
+    // Search button
+    document.getElementById("search_button").addEventListener("click", function() {
+        displayItems();
+    });
+
+
+    // Brand filter
+    document.getElementById("brand_filter").addEventListener("change", function() {
+        displayItems();
+    });
+
+    // Category filter
+    document.getElementById("category_filter").addEventListener("change", function() {
+        displayItems();
+   });
+
+   // Collection type filter
+   document.getElementById("type_filter").addEventListener("change", function() {
+       displayItems();
+   });
+
+</script>
+
+</body>
+</html>
